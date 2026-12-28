@@ -9,7 +9,7 @@ asterisk_counts_by_year = {}
 
 try:
     with open(output_filename, 'w') as outfile:
-        for year in range(2020, 2027):
+        for year in range(2019, 2027):
             try:
                 file_path = f'conf_{year}.md'
                 with open(file_path, 'r') as infile:

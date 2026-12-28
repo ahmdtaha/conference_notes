@@ -39,10 +39,9 @@
 * Explaining the Ambiguity of Object Detection and 6D Pose From Visual Data `ICCV2019` `DE` `UK` `Stanford` `Huawei`	
 	> The paper tackles the problem of 6D pose estimation for objects with ambiguous poses (e.g., symmetric or occluded). Instead of predicting a single pose, the paper predicts M poses. Then, the paper uses PCA to decide if the object has ambiguous poses. For unambiguous  objects, the final pose is computed as a geometric mean of the predicted poses. For ambiguous objects, the M predicted poses are merged into a few poses using the mean-shift clustering algorithm, which doesn't require a prior on the number of clusters K.
 	
-* Semi-supervised Domain Adaptation via Minimax Entropy
+* Semi-supervised Domain Adaptation via Minimax Entropy `ICCV2019`
 	> Interesting `PI_Reading_Grp`
-* The lottery ticket hypothesis: Finding sparse, trainable neural networks **#iclr2019**
-* Imagenet-Trained Cnns Are Biased Towards Texture; Increasing Shape Bias Improves Accuracy And Robustness **#iclr2019**
+
 * Updates in Human-AI Teams: Understanding and Addressing the Performance/Compatibility Tradeoff `AAAI2019` 
 	> Well motivated paper!
 * Contrastive Multiview Coding **#arxiv2019**
@@ -51,12 +50,6 @@
 	> Heavy reading but it is worth it
 * Efficient and Effective Dropout for Deep Convolutional Neural Networks **#arxiv2019**
 * Visualizing deep similarity networks **#wacv2019**
-* Spreading vectors for similarity search `ICLR2019`
-* Proxylessnas: Direct Neural Architecture Search On Target Task And Hardware `ICLR2019`
-* Dynamic channel pruning: Feature boosting and suppression `ICLR2019`
-* Learning deep representations by mutual information estimation and maximization `ICLR2019`
-* Slimmable Neural Networks `ICLR2019` `Nice`
-	> Train neural network with different widths (switches) [1.0,0.5]. The key idea to use different BatchNorm layers for different switches. Slimmable networks brings multiple advantages: (1) Train a single network compared to multiple individual networks, (2) adjust the computational cost budget of a network during inference on the fly, (3) avoid downloading individual models to the deployment environment.
 * Transferability vs. Discriminability: Batch Spectral Penalization for Adversarial Domain Adaptation `ICML` `2019`
 
 * Set Transformer: A Framework for Attention-based Permutation-Invariant Neural Networks `ICML` `2019` `UK` `Nice`
